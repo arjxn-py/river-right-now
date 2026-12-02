@@ -1,0 +1,23 @@
+name: river-right-now
+channels:
+  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-python
+  - jupytergis-lite >=0.18.7
+  - polars
+  - pandas
+  - pyarrow
+  - pyproj
+  - pydantic
+  - requests
+  - jsonschema
+  - platformdirs
+  - openpyxl
+  - pypdf
+  - python-dotenv
+  - urllib3
+  - tzdata
+  - matplotlib
+  - pip:
+      - rivretrieve==0.2.0
